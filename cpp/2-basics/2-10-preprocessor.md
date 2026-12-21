@@ -17,7 +17,7 @@ The directives used most often are:
 
 **Example Usage**
 
-```c++
+```cpp
 #include <iostream>
 
 #define PRINT_JOE
@@ -41,7 +41,7 @@ We can comment out multi-line comments using the same preprocessor directives we
 
 **Example Usage**
 
-```c++
+```cpp
 int main() {
     std::cout << "Joe\n";
 
