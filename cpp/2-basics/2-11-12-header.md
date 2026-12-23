@@ -84,3 +84,11 @@ int getSquareSides() {
 
 #endif
 ```
+
+## `#pragma once`
+
+Modern compilers support a simpler header guard serving the same purpose: `#pragma once`. 
+
+Not all compilers support `#pragma once` though, so it should be researched before use that the compiler version where code is ran is compatible. 
+
+Generally speaking, continue to use traditional header guards.
