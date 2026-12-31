@@ -32,3 +32,10 @@ It should be noted that **`sizeof()`** does not include dynamically allocated me
 | std::uint32_t | 4 byte unsigned | 0 to 4,294,967,295 |
 | std::int64_t | 8 byte signed | -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 |
 | std::uint64_t | 8 byte unsigned | 0 to 18,446,744,073,709,551,615 |
+
+- `int8_t` and `uint8_t` typically behave and are treated the same as `signed char` and `unsigned char` respectively. 
+   - This is due to `signed char` being the only available 8-bit signed integral type since `bool` and `char` are not considered to be signed integral types.
+
+- On a platform where `int` is 32-bits, `std::int32_t` will be an alias for `int`. On a system where `int` is 16-bits and `long` is 32-bits, `std::int32_t` will be an alias for `long` instead.
+
+- Avoid `short` and `long` when possible and instead use a fixed-width integer type instead.
